@@ -1,0 +1,19 @@
+---
+description: After any backend change, restart the backend server
+alwaysApply: true
+---
+
+# Restart backend after changes
+
+When you modify any file in **backend/** (Python, .env, requirements, etc.):
+
+1. **Restart the backend** so changes take effect. Code changes are picked up by `--reload` only for Python files; .env and new dependencies require a full restart.
+2. From the project root, run (or tell the user to run):
+   ```bash
+   cd backend
+   .\venv\Scripts\Activate.ps1   # Windows
+   python run.py
+   ```
+   Or: "Restart the backend" and run the start command in the backend directory.
+
+Do not forget to restart after backend changes.
