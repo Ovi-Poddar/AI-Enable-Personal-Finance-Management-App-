@@ -1,5 +1,15 @@
 # Personal Finance App - Basic Requirements
 
+## Screenshots
+
+| Dashboard | AI Summary | AI Suggestions |
+|-----------|------------|-----------------|
+| ![Dashboard](docs/images/Dashboard_Image.png) | ![AI Summary](docs/images/Summary_Image.png) | ![AI Suggestions](docs/images/Suggestions_Image.png) |
+
+*(Images are in `docs/images/`: `Dashboard_Image.png`, `Summary_Image.png`, `Suggestions_Image.png`.)*
+
+---
+
 ## Core Features (MVP)
 
 ### 1. Transaction Management

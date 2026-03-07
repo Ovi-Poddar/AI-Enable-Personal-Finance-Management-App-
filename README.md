@@ -11,6 +11,12 @@ A modern full-stack personal finance tracking application with AI-powered insigh
 - 📈 **Analytics**: View spending patterns and top categories
 - 🎨 **Modern UI**: Beautiful, responsive interface
 
+## Screenshots
+
+| Dashboard | AI Summary | AI Suggestions |
+|-----------|------------|-----------------|
+| ![Dashboard](docs/images/Dashboard_Image.png) | ![AI Summary](docs/images/Summary_Image.png) | ![AI Suggestions](docs/images/Suggestions_Image.png) |
+
 ## Tech Stack
 
 ### Backend
